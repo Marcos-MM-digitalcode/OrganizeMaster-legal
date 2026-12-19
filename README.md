@@ -1,0 +1,2 @@
+# OrganizeMaster-legal
+HTTPS
